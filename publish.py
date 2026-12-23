@@ -21,6 +21,7 @@ def git(*args):
 
 
 subprocess.run([sys.executable, HERE / "check.py"], check=True)
+INDEX.parent.mkdir(exist_ok=True)
 INDEX.unlink(missing_ok=True)
 git("add", "--all")
 tree = git("write-tree")
