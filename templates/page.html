@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="$lang">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'self'">
+<title>$title</title>
+<meta name="description" content="$description">
+$head<link rel="stylesheet" href="${root}assets/site.css">
+</head>
+<body>
+<a class="skip" href="#indhold">$skip</a>
+$notice<header class="site-header">
+<a class="logo" href="${root}$home">$site</a>
+<nav aria-label="$menu">
+$links
+</nav>
+</header>
+<main id="indhold">
+$main
+</main>
+<footer class="site-footer">
+<p><strong>$centre</strong><br>Albani Torv 6 – 5000 Odense C<br><a href="https://www.sdu.dk/hca">www.sdu.dk/hca</a></p>
+<p><a href="https://hcandersen.dk/">hcandersen.dk</a><br><a href="https://andersen.sdu.dk/brevbase/">Brevbasen</a></p>
+<p>© H.C. Andersen Centret, Syddansk Universitet. $rights</p>
+</footer>
+</body>
+</html>

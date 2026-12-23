@@ -1,0 +1,13 @@
+# The address the site will have. Not decided yet; it is only used when test = false.
+live = "https://breve.hcandersen.dk"
+
+# While this is a test site, search engines are asked to stay away and every page
+# has the notice below. With false, the build is ready for the domain in "live".
+test = true
+
+# Where the test site is found on its server
+test_path = "/breve3/"
+
+[notice]
+da = 'Testudgave. Den officielle udgave er <a href="https://andersen.sdu.dk/brevbase/">Brevbasen</a>.'
+en = 'Test version. The official edition is <a href="https://andersen.sdu.dk/brevbase/">Brevbasen</a>.'

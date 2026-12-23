@@ -1,0 +1,52 @@
+# Builds the site and publishes it to gh-pages. Started by hand only:
+# Actions -> Publish site -> Run workflow. The letters are private, and the job
+# reads them with a token saved in this repository as the secret SOURCES_TOKEN.
+# See "Publish" in README.md.
+
+name: Publish site
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write  # publish.py pushes to gh-pages
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/checkout@v4
+        with:
+          repository: ogierMontanus/breve-data
+          token: ${{ secrets.SOURCES_TOKEN }}
+          path: .sources
+          persist-credentials: false
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install -r requirements.txt
+
+      - name: Make the TEI files
+        run: |
+          python .sources/scripts/extract_brevbasen.py
+          echo 'data = ".sources"' > local.toml
+
+      - name: Build
+        run: python build.py
+
+      - name: Check and publish
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python publish.py

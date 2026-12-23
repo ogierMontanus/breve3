@@ -1,0 +1,3 @@
+open-processing-model==0.11.1
+pagefind[bin]==1.6.0
+lxml>=5

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:pb="http://teipublisher.com/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>The letters of H.C. Andersen</title>
+            </titleStmt>
+            <publicationStmt>
+                <p>H.C. Andersen Centret. Extends teipublisher.odd, copyright e-editiones, CC BY 4.0.</p>
+            </publicationStmt>
+            <sourceDesc>
+                <p>How the text of a letter is shown. The facts about the letter are added by build.py.</p>
+            </sourceDesc>
+        </fileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <schemaSpec ident="breve" start="TEI" source="teipublisher.odd">
+                <elementSpec ident="ref" mode="change">
+                    <desc>Brevbasen has numbers for other letters and for works. build.py removes links to letters that do not exist.</desc>
+                    <model predicate="@type='letter' and @target" behaviour="link">
+                        <param name="uri" value="'../' || substring-before(substring-after(@target, 'breve-'), '.xml') || '/'"/>
+                    </model>
+                    <model predicate="@type='work' and @n" behaviour="link">
+                        <param name="uri" value="'https://andersen.sdu.dk/vaerk/register/info.html?vid=' || @n"/>
+                    </model>
+                    <model predicate="@target" behaviour="link">
+                        <param name="uri" value="@target"/>
+                    </model>
+                    <model behaviour="inline"/>
+                </elementSpec>
+                <elementSpec ident="ptr" mode="change">
+                    <desc>The number of a note. The notes themselves are not in the data yet.</desc>
+                    <model predicate="@type='note'" behaviour="pass-through">
+                        <param name="n" value="string(@n)"/>
+                        <pb:template xmlns="" xml:space="preserve"><sup class="note">[[n]]</sup></pb:template>
+                    </model>
+                </elementSpec>
+                <elementSpec ident="hi" mode="change">
+                    <model predicate="@rend='bold'" behaviour="inline">
+                        <outputRendition>font-weight: bold;</outputRendition>
+                    </model>
+                    <model predicate="@rend='underline'" behaviour="inline">
+                        <outputRendition>text-decoration: underline;</outputRendition>
+                    </model>
+                    <model predicate="@rend='superscript'" behaviour="inline">
+                        <outputRendition>vertical-align: super; font-size: smaller; line-height: 0;</outputRendition>
+                    </model>
+                    <model behaviour="inline">
+                        <outputRendition>font-style: italic;</outputRendition>
+                    </model>
+                </elementSpec>
+            </schemaSpec>
+        </body>
+    </text>
+</TEI>

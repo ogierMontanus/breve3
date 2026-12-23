@@ -1,0 +1,5 @@
+# Copy to local.toml (ignored by git) and fill in the path on your machine.
+# In Windows paths, write / instead of \.
+
+# The folder breve-data, after "python scripts/extract_brevbasen.py" has been run there
+data = "../breve-data"

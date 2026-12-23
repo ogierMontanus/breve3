@@ -1,0 +1,19 @@
+# How opm renders the letters. OPM Studio reads this file too: see "Change how the letters look" in README.md.
+
+[project]
+pythonpath = ["."]
+
+[transform]
+odd = "odd/breve.odd"
+xpath_extensions = ["opm.runtime.common_xpath_functions"]
+
+# Settings that opm's teipublisher.odd expects
+[transform.namespaces]
+global = "http://teipublisher.com/global"
+
+[transform.variables.global]
+register-root = "urn:registers"
+address-by-id = false
+
+[transform.web]
+webcomponents = false

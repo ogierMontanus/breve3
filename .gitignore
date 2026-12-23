@@ -1,0 +1,13 @@
+# Generated
+_site/
+.build/
+__pycache__/
+
+# The letters are private: never commit them
+local.toml
+.sources/
+*.csv
+*.sql
+*.gz
+*.zip
+*.xml
