@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'self'">
+<title>Søg i teksterne – H.C. Andersens breve</title>
+<meta name="description" content="Søg i de 9.944 breve, der har tekst. Andersen og hans samtid staver efter datidens regler: prøv også fx »Kjøbenhavn« og »gaae«. Sæt en vending i anførselstegn for at finde den ordret.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#indhold">Gå til indhold</a>
+<p class="notice">Testudgave. Den officielle udgave er <a href="https://andersen.sdu.dk/brevbase/">Brevbasen</a>.</p>
+<header class="site-header">
+<a class="logo" href="../">H.C. Andersens breve</a>
+<nav aria-label="Hovedmenu">
+<a href="../breve/">Breve</a>
+<a href="../personer/">Personer</a>
+<a href="../soeg/" aria-current="true">Søg i teksterne</a>
+<a href="../om/">Om sitet</a>
+<a href="../en/soeg/" lang="en">English</a>
+</nav>
+</header>
+<main id="indhold">
+<section>
+<h1>Søg i teksterne</h1>
+<p>Søg i de 9.944 breve, der har tekst. Andersen og hans samtid staver efter datidens regler: prøv også fx »Kjøbenhavn« og »gaae«. Sæt en vending i anførselstegn for at finde den ordret.</p>
+<noscript><p>Søgningen kræver JavaScript. Uden kan du finde breve efter år under »Breve« og efter navn under »Personer«.</p></noscript>
+<form class="filter" role="search" hidden data-root="../" data-home="../" data-words="{&quot;months&quot;: [&quot;januar&quot;, &quot;februar&quot;, &quot;marts&quot;, &quot;april&quot;, &quot;maj&quot;, &quot;juni&quot;, &quot;juli&quot;, &quot;august&quot;, &quot;september&quot;, &quot;oktober&quot;, &quot;november&quot;, &quot;december&quot;], &quot;languages&quot;: {&quot;da&quot;: &quot;dansk&quot;, &quot;de&quot;: &quot;tysk&quot;, &quot;en&quot;: &quot;engelsk&quot;, &quot;fr&quot;: &quot;fransk&quot;, &quot;sv&quot;: &quot;svensk&quot;, &quot;nl&quot;: &quot;nederlandsk&quot;, &quot;it&quot;: &quot;italiensk&quot;, &quot;es&quot;: &quot;spansk&quot;, &quot;no&quot;: &quot;norsk&quot;}, &quot;undated&quot;: &quot;Uden dato&quot;, &quot;found&quot;: &quot;%1 breve&quot;, &quot;found_one&quot;: &quot;1 brev&quot;, &quot;nothing&quot;: &quot;Ingen breve indeholder det, du søger&quot;, &quot;failed&quot;: &quot;Søgningen kunne ikke hentes. Prøv at genindlæse siden.&quot;, &quot;also_try&quot;: &quot;Andre stavemåder:&quot;}">
+<label class="wide">Søgeord<input type="search" name="q" autocomplete="off"></label>
+<label>Periode<select name="tid"><option value="">Hele perioden</option><option value="1800">1800’erne</option><option value="1810">1810’erne</option><option value="1820">1820’erne</option><option value="1830">1830’erne</option><option value="1840">1840’erne</option><option value="1850">1850’erne</option><option value="1860">1860’erne</option><option value="1870">1870’erne</option><option value="1880">1880’erne</option><option value="1930">1930’erne</option></select></label>
+<label>Sprog<select name="sprog"><option value="">Alle sprog</option><option value="da">dansk</option><option value="de">tysk</option><option value="en">engelsk</option><option value="sv">svensk</option><option value="fr">fransk</option><option value="nl">nederlandsk</option><option value="it">italiensk</option><option value="es">spansk</option></select></label>
+<label>Sortér efter<select name="orden"><option value="">Relevans</option><option value="asc">Ældste først</option><option value="desc">Nyeste først</option></select></label>
+<p><span role="status"></span></p>
+</form>
+<p class="variants" hidden></p>
+<ol class="hits"></ol>
+<p class="more" hidden><button type="button">Vis flere</button></p>
+</section>
+<script src="../assets/soeg.js" type="module"></script>
+</main>
+<footer class="site-footer">
+<p><strong>H.C. Andersen Centret</strong><br>Albani Torv 6 – 5000 Odense C<br><a href="https://www.sdu.dk/hca">www.sdu.dk/hca</a></p>
+<p><a href="https://hcandersen.dk/">hcandersen.dk</a><br><a href="https://andersen.sdu.dk/brevbase/">Brevbasen</a></p>
+<p>© H.C. Andersen Centret, Syddansk Universitet. Alle rettigheder forbeholdes.</p>
+</footer>
+</body>
+</html>

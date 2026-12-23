@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'self'">
+<title>Letters – The Letters of Hans Christian Andersen</title>
+<meta name="description" content="All letters in Brevbasen, year by year">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#indhold">Skip to content</a>
+<p class="notice">Test version. The official edition is <a href="https://andersen.sdu.dk/brevbase/">Brevbasen</a>.</p>
+<header class="site-header">
+<a class="logo" href="../../en/">The Letters of Hans Christian Andersen</a>
+<nav aria-label="Main menu">
+<a href="../../en/breve/" aria-current="true">Letters</a>
+<a href="../../en/personer/">People</a>
+<a href="../../en/soeg/">Search the texts</a>
+<a href="../../en/om/">About the site</a>
+<a href="../../breve/" lang="da">Dansk</a>
+</nav>
+</header>
+<main id="indhold">
+<section>
+<h1>Letters</h1>
+<form class="filter" role="search" hidden data-words="{&quot;months&quot;: [&quot;January&quot;, &quot;February&quot;, &quot;March&quot;, &quot;April&quot;, &quot;May&quot;, &quot;June&quot;, &quot;July&quot;, &quot;August&quot;, &quot;September&quot;, &quot;October&quot;, &quot;November&quot;, &quot;December&quot;], &quot;languages&quot;: {&quot;da&quot;: &quot;Danish&quot;, &quot;de&quot;: &quot;German&quot;, &quot;en&quot;: &quot;English&quot;, &quot;fr&quot;: &quot;French&quot;, &quot;sv&quot;: &quot;Swedish&quot;, &quot;nl&quot;: &quot;Dutch&quot;, &quot;it&quot;: &quot;Italian&quot;, &quot;es&quot;: &quot;Spanish&quot;, &quot;no&quot;: &quot;Norwegian&quot;}, &quot;undated&quot;: &quot;Undated&quot;, &quot;unknown&quot;: &quot;unknown&quot;, &quot;to_word&quot;: &quot;to&quot;, &quot;no_text&quot;: &quot;no text&quot;, &quot;some&quot;: &quot;Showing %1 of %2 letters&quot;, &quot;none&quot;: &quot;No letters match your choice&quot;}">
+<label class="wide">Name of sender or recipient<input type="search" name="navn" autocomplete="off"></label>
+<label>The person is<select name="rolle"><option value="">Either</option><option value="fra">Sender</option><option value="til">Recipient</option></select></label>
+<label>From year<input type="number" name="fra" min="1807" max="1932" inputmode="numeric"></label>
+<label>To year<input type="number" name="til" min="1807" max="1932" inputmode="numeric"></label>
+<label>Language<select name="sprog"><option value="">All languages</option><option value="da">Danish</option><option value="de">German</option><option value="en">English</option><option value="sv">Swedish</option><option value="fr">French</option><option value="nl">Dutch</option><option value="it">Italian</option><option value="es">Spanish</option></select></label>
+<label>Original held by<select name="sted"><option value="">All places</option><option value="Antikvarisk Samling Ribe">Antikvarisk Samling Ribe</option><option value="Archiv der Hansestadt, Hamburg">Archiv der Hansestadt, Hamburg</option><option value="Archiv des Germanischen Nationalmuseums in Nürnberg">Archiv des Germanischen Nationalmuseums in Nürnberg</option><option value="Bayrische Staatsbibliothek, München">Bayrische Staatsbibliothek, München</option><option value="Biblioteka Jagiellonska, Krakow">Biblioteka Jagiellonska, Krakow</option><option value="Borgå Museum, Runebergs Hem">Borgå Museum, Runebergs Hem</option><option value="British Library">British Library</option><option value="Bryman Ridges, Hartfort, Connecticut">Bryman Ridges, Hartfort, Connecticut</option><option value="Collinske Brevsamling">Collinske Brevsamling</option><option value="Danmarks tekniske Museum">Danmarks tekniske Museum</option><option value="Davids Samling">Davids Samling</option><option value="Det kongelige Bibliotek">Det kongelige Bibliotek</option><option value="Det kongelige bibliotek - håndskriftafdelingens brevbase">Det kongelige bibliotek - håndskriftafdelingens brevbase</option><option value="Deutsches Literatur Archiv Marbach">Deutsches Literatur Archiv Marbach</option><option value="Edinburgh University Library">Edinburgh University Library</option><option value="Flemming Pedersens HCA-samling">Flemming Pedersens HCA-samling</option><option value="Frankfurter Goethe-Haus / Freies Deutsches Hochstift Handschriftenabteilung">Frankfurter Goethe-Haus / Freies Deutsches Hochstift Handschriftenabteilung</option><option value="Frederiksberg Biblioteks H. C. Andersen Registrant">Frederiksberg Biblioteks H. C. Andersen Registrant</option><option value="Frederiksborg Slot">Frederiksborg Slot</option><option value="Fritz Reuter Literaturarchiv Hans-Joachim Griephan Berlin">Fritz Reuter Literaturarchiv Hans-Joachim Griephan Berlin</option><option value="Germanisches Nationalmuseum, Nürnberg">Germanisches Nationalmuseum, Nürnberg</option><option value="Glomdalsmuseet">Glomdalsmuseet</option><option value="Griegsamlingen, Bergen offentlige bibliotek">Griegsamlingen, Bergen offentlige bibliotek</option><option value="Göteborg Universitetsbibliotek">Göteborg Universitetsbibliotek</option><option value="H.C. Andersen Centret">H.C. Andersen Centret</option><option value="H.C. Andersens Hus">H.C. Andersens Hus</option><option value="H.C. Andersens Hus, Stampesamlingen">H.C. Andersens Hus, Stampesamlingen</option><option value="Heinrich-Heine-Institut, Düsseldorf">Heinrich-Heine-Institut, Düsseldorf</option><option value="Helga C. Melchiors Familiefond">Helga C. Melchiors Familiefond</option><option value="Hendes Majestæt Dronningens Håndbibliotek">Hendes Majestæt Dronningens Håndbibliotek</option><option value="Hersholt Collection, Library of Congress">Hersholt Collection, Library of Congress</option><option value="Herzog August Bibliothek Wolfenbüttel">Herzog August Bibliothek Wolfenbüttel</option><option value="Holsteinborg">Holsteinborg</option><option value="Islands Nationalbibliotek">Islands Nationalbibliotek</option><option value="Justin Schiller">Justin Schiller</option><option value="Kantonsbibliothek Vadiana, St. Gallen">Kantonsbibliothek Vadiana, St. Gallen</option><option value="Klassik Stiftung Weimar">Klassik Stiftung Weimar</option><option value="Kotte Autographs">Kotte Autographs</option><option value="Kungliga Biblioteket Stockholm">Kungliga Biblioteket Stockholm</option><option value="Kunstsammlungen der Veste Coburg">Kunstsammlungen der Veste Coburg</option><option value="Landsarkivet for Sjælland">Landsarkivet for Sjælland</option><option value="Library of Congress, Washington">Library of Congress, Washington</option><option value="Lippische Landesbibliothek, Detmold">Lippische Landesbibliothek, Detmold</option><option value="Marc Sagniers Samling, Paris">Marc Sagniers Samling, Paris</option><option value="Musik- och Teaterbiblioteket, Stockholm">Musik- och Teaterbiblioteket, Stockholm</option><option value="Müllerske privatsamling">Müllerske privatsamling</option><option value="Münchener Stadtbibliothek">Münchener Stadtbibliothek</option><option value="Nasjonalbiblioteket Oslo">Nasjonalbiblioteket Oslo</option><option value="New York Public Library, Anthony Coll.">New York Public Library, Anthony Coll.</option><option value="New York Public Library, Manuscr. Division, Misc. Papers">New York Public Library, Manuscr. Division, Misc. Papers</option><option value="Nobelbiblioteket Stockholm">Nobelbiblioteket Stockholm</option><option value="Nordiska Museet, Stockholm">Nordiska Museet, Stockholm</option><option value="Odsherred Museum">Odsherred Museum</option><option value="Pierpont Morgan Library, New York">Pierpont Morgan Library, New York</option><option value="Rigsarkivet">Rigsarkivet</option><option value="Riksarkivet, Stockholm">Riksarkivet, Stockholm</option><option value="Roskilde Museum">Roskilde Museum</option><option value="Schleswig Holsteinische Landesbibliothek, Kiel">Schleswig Holsteinische Landesbibliothek, Kiel</option><option value="Se tilknyttede bibliografiposter">Se tilknyttede bibliografiposter</option><option value="Sorø Akademis Skole">Sorø Akademis Skole</option><option value="Stadt- und Landesbibliothek Dortmund">Stadt- und Landesbibliothek Dortmund</option><option value="Stadtarchiv Hannover">Stadtarchiv Hannover</option><option value="Stadtarchiv Leipzig">Stadtarchiv Leipzig</option><option value="Statens Privatarkiver (H.C. Andersen Breve), Rigsarkivet">Statens Privatarkiver (H.C. Andersen Breve), Rigsarkivet</option><option value="Statsbiblioteket, Aarhus">Statsbiblioteket, Aarhus</option><option value="Stiftung Eutiner Landesbibliothek">Stiftung Eutiner Landesbibliothek</option><option value="Stiftung Preussischer Kulturbesitz">Stiftung Preussischer Kulturbesitz</option><option value="Staatsbibliothek zu Berlin">Staatsbibliothek zu Berlin</option><option value="Svenska Akademien">Svenska Akademien</option><option value="Sächsische Landesbibliothek/ Staats- und Universitätsbibliothek - Dresden">Sächsische Landesbibliothek/ Staats- und Universitätsbibliothek - Dresden</option><option value="Søllerød Museum">Søllerød Museum</option><option value="Teatermuseet">Teatermuseet</option><option value="The Historical Society of Pennsylvania">The Historical Society of Pennsylvania</option><option value="Thorvaldsens Museum">Thorvaldsens Museum</option><option value="Thüringisches Hauptstaatsarchiv, Klassik Stiftung Weimar">Thüringisches Hauptstaatsarchiv, Klassik Stiftung Weimar</option><option value="Universiteitsbibliotheek Leiden">Universiteitsbibliotheek Leiden</option><option value="Universitetsbiblioteket i Trondheim">Universitetsbiblioteket i Trondheim</option><option value="Universitetsbiblioteket Uppsala">Universitetsbiblioteket Uppsala</option><option value="Universitetsbibliothek Kiel">Universitetsbibliothek Kiel</option><option value="University Illinois">University Illinois</option><option value="University Library Amsterdam, Diederichs Collection">University Library Amsterdam, Diederichs Collection</option><option value="University of Tartu Library, Friedrich Ludwig Schardius autograph collection">University of Tartu Library, Friedrich Ludwig Schardius autograph collection</option><option value="Universitäts- und Landesbibliothek Bonn">Universitäts- und Landesbibliothek Bonn</option><option value="Universitätsbibliothek Basel">Universitätsbibliothek Basel</option><option value="Universitätsbibliothek Leipzig">Universitätsbibliothek Leipzig</option><option value="Universitätsbibliothek Mainz">Universitätsbibliothek Mainz</option><option value="Universitätsbibliothek Marburg">Universitätsbibliothek Marburg</option><option value="Vieweg-Archive der Universitätsbibliothek Braunschweig">Vieweg-Archive der Universitätsbibliothek Braunschweig</option><option value="Zentral- und Landesbibliothek Berlin">Zentral- und Landesbibliothek Berlin</option><option value="Zentralbibliothek Zürich">Zentralbibliothek Zürich</option><option value="Österreichische Nationalbibliothek Wien">Österreichische Nationalbibliothek Wien</option></select></label>
+<label>Text<select name="tekst"><option value="">All letters</option><option value="ja">With text</option><option value="nej">Without text</option></select></label>
+<p><span role="status"></span> <button type="reset" hidden>Reset</button></p>
+</form>
+<ul class="letters results" hidden></ul>
+<p class="more" hidden><button type="button">Show more</button></p>
+<div class="by-year">
+<h2>Letters by year</h2>
+<ul class="years">
+<li><a href="1807/">1807</a> <small>1</small></li>
+<li><a href="1817/">1817</a> <small>1</small></li>
+<li><a href="1819/">1819</a> <small>5</small></li>
+<li><a href="1820/">1820</a> <small>8</small></li>
+<li><a href="1821/">1821</a> <small>11</small></li>
+<li><a href="1822/">1822</a> <small>29</small></li>
+<li><a href="1823/">1823</a> <small>44</small></li>
+<li><a href="1824/">1824</a> <small>28</small></li>
+<li><a href="1825/">1825</a> <small>62</small></li>
+<li><a href="1826/">1826</a> <small>114</small></li>
+<li><a href="1827/">1827</a> <small>43</small></li>
+<li><a href="1828/">1828</a> <small>30</small></li>
+<li><a href="1829/">1829</a> <small>50</small></li>
+<li><a href="1830/">1830</a> <small>132</small></li>
+<li><a href="1831/">1831</a> <small>146</small></li>
+<li><a href="1832/">1832</a> <small>148</small></li>
+<li><a href="1833/">1833</a> <small>252</small></li>
+<li><a href="1834/">1834</a> <small>196</small></li>
+<li><a href="1835/">1835</a> <small>104</small></li>
+<li><a href="1836/">1836</a> <small>138</small></li>
+<li><a href="1837/">1837</a> <small>120</small></li>
+<li><a href="1838/">1838</a> <small>142</small></li>
+<li><a href="1839/">1839</a> <small>163</small></li>
+<li><a href="1840/">1840</a> <small>218</small></li>
+<li><a href="1841/">1841</a> <small>222</small></li>
+<li><a href="1842/">1842</a> <small>165</small></li>
+<li><a href="1843/">1843</a> <small>356</small></li>
+<li><a href="1844/">1844</a> <small>283</small></li>
+<li><a href="1845/">1845</a> <small>310</small></li>
+<li><a href="1846/">1846</a> <small>373</small></li>
+<li><a href="1847/">1847</a> <small>568</small></li>
+<li><a href="1848/">1848</a> <small>368</small></li>
+<li><a href="1849/">1849</a> <small>245</small></li>
+<li><a href="1850/">1850</a> <small>278</small></li>
+<li><a href="1851/">1851</a> <small>308</small></li>
+<li><a href="1852/">1852</a> <small>184</small></li>
+<li><a href="1853/">1853</a> <small>231</small></li>
+<li><a href="1854/">1854</a> <small>161</small></li>
+<li><a href="1855/">1855</a> <small>299</small></li>
+<li><a href="1856/">1856</a> <small>300</small></li>
+<li><a href="1857/">1857</a> <small>356</small></li>
+<li><a href="1858/">1858</a> <small>297</small></li>
+<li><a href="1859/">1859</a> <small>256</small></li>
+<li><a href="1860/">1860</a> <small>366</small></li>
+<li><a href="1861/">1861</a> <small>310</small></li>
+<li><a href="1862/">1862</a> <small>296</small></li>
+<li><a href="1863/">1863</a> <small>245</small></li>
+<li><a href="1864/">1864</a> <small>228</small></li>
+<li><a href="1865/">1865</a> <small>278</small></li>
+<li><a href="1866/">1866</a> <small>503</small></li>
+<li><a href="1867/">1867</a> <small>371</small></li>
+<li><a href="1868/">1868</a> <small>397</small></li>
+<li><a href="1869/">1869</a> <small>419</small></li>
+<li><a href="1870/">1870</a> <small>432</small></li>
+<li><a href="1871/">1871</a> <small>331</small></li>
+<li><a href="1872/">1872</a> <small>351</small></li>
+<li><a href="1873/">1873</a> <small>485</small></li>
+<li><a href="1874/">1874</a> <small>456</small></li>
+<li><a href="1875/">1875</a> <small>212</small></li>
+<li><a href="1876/">1876</a> <small>4</small></li>
+<li><a href="1877/">1877</a> <small>6</small></li>
+<li><a href="1878/">1878</a> <small>4</small></li>
+<li><a href="1880/">1880</a> <small>1</small></li>
+<li><a href="1882/">1882</a> <small>2</small></li>
+<li><a href="1885/">1885</a> <small>2</small></li>
+<li><a href="1886/">1886</a> <small>1</small></li>
+<li><a href="1887/">1887</a> <small>1</small></li>
+<li><a href="1932/">1932</a> <small>1</small></li>
+<li><a href="uden-aar/">Undated</a> <small>139</small></li>
+</ul>
+</div>
+</section>
+<script src="../../assets/breve.js" defer></script>
+</main>
+<footer class="site-footer">
+<p><strong>Hans Christian Andersen Centre</strong><br>Albani Torv 6 – 5000 Odense C<br><a href="https://www.sdu.dk/hca">www.sdu.dk/hca</a></p>
+<p><a href="https://hcandersen.dk/">hcandersen.dk</a><br><a href="https://andersen.sdu.dk/brevbase/">Brevbasen</a></p>
+<p>© H.C. Andersen Centret, Syddansk Universitet. All rights reserved.</p>
+</footer>
+</body>
+</html>

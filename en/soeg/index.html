@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'self'">
+<title>Search the texts – The Letters of Hans Christian Andersen</title>
+<meta name="description" content="Search the 9,944 letters that have a text. The texts are in their original languages, most of them in Danish with the spelling of the time: try “Kjøbenhavn” for København. Put a phrase in quotation marks to find it word for word.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#indhold">Skip to content</a>
+<p class="notice">Test version. The official edition is <a href="https://andersen.sdu.dk/brevbase/">Brevbasen</a>.</p>
+<header class="site-header">
+<a class="logo" href="../../en/">The Letters of Hans Christian Andersen</a>
+<nav aria-label="Main menu">
+<a href="../../en/breve/">Letters</a>
+<a href="../../en/personer/">People</a>
+<a href="../../en/soeg/" aria-current="true">Search the texts</a>
+<a href="../../en/om/">About the site</a>
+<a href="../../soeg/" lang="da">Dansk</a>
+</nav>
+</header>
+<main id="indhold">
+<section>
+<h1>Search the texts</h1>
+<p>Search the 9,944 letters that have a text. The texts are in their original languages, most of them in Danish with the spelling of the time: try “Kjøbenhavn” for København. Put a phrase in quotation marks to find it word for word.</p>
+<noscript><p>The search needs JavaScript. Without it you can find letters by year under “Letters” and by name under “People”.</p></noscript>
+<form class="filter" role="search" hidden data-root="../../" data-home="../../en/" data-words="{&quot;months&quot;: [&quot;January&quot;, &quot;February&quot;, &quot;March&quot;, &quot;April&quot;, &quot;May&quot;, &quot;June&quot;, &quot;July&quot;, &quot;August&quot;, &quot;September&quot;, &quot;October&quot;, &quot;November&quot;, &quot;December&quot;], &quot;languages&quot;: {&quot;da&quot;: &quot;Danish&quot;, &quot;de&quot;: &quot;German&quot;, &quot;en&quot;: &quot;English&quot;, &quot;fr&quot;: &quot;French&quot;, &quot;sv&quot;: &quot;Swedish&quot;, &quot;nl&quot;: &quot;Dutch&quot;, &quot;it&quot;: &quot;Italian&quot;, &quot;es&quot;: &quot;Spanish&quot;, &quot;no&quot;: &quot;Norwegian&quot;}, &quot;undated&quot;: &quot;Undated&quot;, &quot;found&quot;: &quot;%1 letters&quot;, &quot;found_one&quot;: &quot;1 letter&quot;, &quot;nothing&quot;: &quot;No letters contain what you are looking for&quot;, &quot;failed&quot;: &quot;The search could not be loaded. Try reloading the page.&quot;, &quot;also_try&quot;: &quot;Other spellings:&quot;}">
+<label class="wide">Words<input type="search" name="q" autocomplete="off"></label>
+<label>Period<select name="tid"><option value="">The whole period</option><option value="1800">1800s</option><option value="1810">1810s</option><option value="1820">1820s</option><option value="1830">1830s</option><option value="1840">1840s</option><option value="1850">1850s</option><option value="1860">1860s</option><option value="1870">1870s</option><option value="1880">1880s</option><option value="1930">1930s</option></select></label>
+<label>Language<select name="sprog"><option value="">All languages</option><option value="da">Danish</option><option value="de">German</option><option value="en">English</option><option value="sv">Swedish</option><option value="fr">French</option><option value="nl">Dutch</option><option value="it">Italian</option><option value="es">Spanish</option></select></label>
+<label>Sort by<select name="orden"><option value="">Relevance</option><option value="asc">Oldest first</option><option value="desc">Newest first</option></select></label>
+<p><span role="status"></span></p>
+</form>
+<p class="variants" hidden></p>
+<ol class="hits"></ol>
+<p class="more" hidden><button type="button">Show more</button></p>
+</section>
+<script src="../../assets/soeg.js" type="module"></script>
+</main>
+<footer class="site-footer">
+<p><strong>Hans Christian Andersen Centre</strong><br>Albani Torv 6 – 5000 Odense C<br><a href="https://www.sdu.dk/hca">www.sdu.dk/hca</a></p>
+<p><a href="https://hcandersen.dk/">hcandersen.dk</a><br><a href="https://andersen.sdu.dk/brevbase/">Brevbasen</a></p>
+<p>© H.C. Andersen Centret, Syddansk Universitet. All rights reserved.</p>
+</footer>
+</body>
+</html>
